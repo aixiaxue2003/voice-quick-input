@@ -65,4 +65,4 @@ python voice_input.py
 
 ## 许可
 
-代码 MIT，见 [LICENSE](LICENSE)。
+代码个人非商用免费：**PolyForm Noncommercial 1.0.0**，见 [LICENSE](LICENSE)。商用需另行付费授权，见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)。SenseVoice 模型与第三方依赖的许可各自遵循其上游发布页。
