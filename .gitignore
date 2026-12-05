@@ -1,0 +1,11 @@
+.venv/
+venv/
+model/
+config.json
+运行日志.txt
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

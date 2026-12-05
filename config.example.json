@@ -1,0 +1,9 @@
+{
+  "hotkey_vk": 86,
+  "mic_device_keyword": "",
+  "max_record_seconds": 120,
+  "min_record_ms": 400,
+  "beep_on_start": true,
+  "card_x": 40,
+  "card_y": 40
+}
